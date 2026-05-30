@@ -1,0 +1,57 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", serif;
+}
+
+/* Nav Bar */
+.navbar-nav{
+    font-weight:900;
+    color: black;
+    font-size:1rem;
+    margin-left: 2.50rem;
+}
+.navbar{
+  background-color: rgb(245, 239, 239);
+}
+.nav-link:hover{
+  background-color:white;
+  color: black;
+  border-radius: 100%;
+
+}
+
+/* Buttons Gap */
+.logsin{
+    margin-right: 0.15rem;
+    border-radius: 0.70em;
+    background-color: black;
+    font-size:1rem;
+    font-weight:600;
+  }
+  .logsin:hover{
+    color:black;
+    background-color: white;
+  }
+
+  .subscribe:hover{
+    background-color: white;
+    color: #0056b3;
+  }
+  .card-course:hover{
+    background-color: white;
+    color: #dc3545;
+  }
+
+  .course-f:hover{
+       color: black;
+      transform: translateY(-5px);
+      background-color: 0px 6px 12px rgba(0, 0, 0, 0.15);
+  }
+
+  .card:hover{
+    transform: translateY(-5px);
+    background-color: 0px 6px 12px rgba(0, 0, 0, 0.15);
+
+  }
